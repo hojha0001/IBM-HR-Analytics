@@ -1,0 +1,13 @@
+
+---
+
+## 2️⃣ नीचे वाला content paste करो
+
+```txt
+pandas
+numpy
+scikit-learn
+joblib
+streamlit
+matplotlib
+shap
